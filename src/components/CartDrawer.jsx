@@ -445,7 +445,7 @@ export default function CartDrawer({ isCatalogLoading, onRefreshCatalog }) {
                                     disabled={hasUnavailableItems || isSubmitting}
                                 >
                                     <MessageCircle size={20} aria-hidden="true" />
-                                    {isSubmitting ? 'Verificando precios...' : 'Continuar en WhatsApp'}
+                                    {isSubmitting ? 'Verificando precios...' : 'Enviar pedido por WhatsApp'}
                                 </button>
 
                                 <p className={styles.disclaimer}>

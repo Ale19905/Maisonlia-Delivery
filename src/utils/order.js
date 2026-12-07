@@ -36,7 +36,7 @@ export function buildOrderMessage({ lines, customerName, address, notes }) {
         text.push(formatMoney(totals[currency], currency));
     });
 
-    text.push('', '*Entrega:* A coordinar por WhatsApp');
+    text.push('', '*Domicilio:* A coordinar por WhatsApp');
 
     if (customerName.trim()) {
         text.push(`*Nombre:* ${customerName.trim()}`);
@@ -50,11 +50,13 @@ export function buildOrderMessage({ lines, customerName, address, notes }) {
         text.push('', `*Observaciones:* ${notes.trim()}`);
     }
 
+    /*
     text.push(
         '',
         'Los precios y la disponibilidad están sujetos a confirmación del negocio.',
         'El costo de envío se coordina por este medio.'
     );
+    */
 
     return text.join('\n');
 }
